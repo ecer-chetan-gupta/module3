@@ -1,0 +1,15 @@
+{
+  "name": "vulnerable-node-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js application containing highly vulnerable dependencies for Snyk testing.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "minimist": "1.2.0",
+    "axios": "0.18.0"
+  }
+}
